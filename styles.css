@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(33deg, deeppink, blue, )no-repeat;
+}
+
+.guillemet-dore {
+    font-family: 'Playfair Display', Georgia, serif;
+    /* Police élégante */
+    font-size: 8rem;
+    /* Très grande taille */
+    color: #C89A51;
+    /* Le code couleur hexadécimal exact du doré sur la maquette */
+    line-height: 0;
+    /* Évite que le guillemet ne décale trop le texte en hauteur */
+    vertical-align: bottom;
+    /* Ajustement de l'alignement */
+}
